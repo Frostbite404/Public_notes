@@ -1,0 +1,218 @@
+{
+  "main": {
+    "id": "d869de283e0fa58d",
+    "type": "split",
+    "children": [
+      {
+        "id": "6d6bc344c771c31d",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "3e29f89c894998ba",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "CRTP/0.1 Introduction to Active Directory.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "0.1 Introduction to Active Directory"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "vertical"
+  },
+  "left": {
+    "id": "c745396d8b70adfd",
+    "type": "split",
+    "children": [
+      {
+        "id": "216703f135c41a09",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "72491a156515851f",
+            "type": "leaf",
+            "state": {
+              "type": "file-explorer",
+              "state": {
+                "sortOrder": "alphabetical",
+                "autoReveal": false
+              },
+              "icon": "lucide-folder-closed",
+              "title": "Files"
+            }
+          },
+          {
+            "id": "44aa28afdbb89f62",
+            "type": "leaf",
+            "state": {
+              "type": "search",
+              "state": {
+                "query": "sql",
+                "matchingCase": false,
+                "explainSearch": false,
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical"
+              },
+              "icon": "lucide-search",
+              "title": "Search"
+            }
+          },
+          {
+            "id": "3d30d1a273346af6",
+            "type": "leaf",
+            "state": {
+              "type": "bookmarks",
+              "state": {},
+              "icon": "lucide-bookmark",
+              "title": "Bookmarks"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 200
+  },
+  "right": {
+    "id": "c28889f1b996ef00",
+    "type": "split",
+    "children": [
+      {
+        "id": "27f0d4435b3092b5",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "ba3e85ad534e7b4f",
+            "type": "leaf",
+            "state": {
+              "type": "backlink",
+              "state": {
+                "file": "Tryhackme/C2 command and control/C2 command and control.md",
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical",
+                "showSearch": false,
+                "searchQuery": "",
+                "backlinkCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-coming-in",
+              "title": "Backlinks for C2 command and control"
+            }
+          },
+          {
+            "id": "e84c6010aa3ec7bf",
+            "type": "leaf",
+            "state": {
+              "type": "outgoing-link",
+              "state": {
+                "file": "Tryhackme/The Lay of the Land.md",
+                "linksCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-going-out",
+              "title": "Outgoing links from The Lay of the Land"
+            }
+          },
+          {
+            "id": "2fab6ed5699b09b5",
+            "type": "leaf",
+            "state": {
+              "type": "tag",
+              "state": {
+                "sortOrder": "frequency",
+                "useHierarchy": true
+              },
+              "icon": "lucide-tags",
+              "title": "Tags"
+            }
+          },
+          {
+            "id": "f420cbe1a0649b03",
+            "type": "leaf",
+            "state": {
+              "type": "outline",
+              "state": {
+                "file": "Tryhackme/The Lay of the Land.md"
+              },
+              "icon": "lucide-list",
+              "title": "Outline of The Lay of the Land"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300,
+    "collapsed": true
+  },
+  "left-ribbon": {
+    "hiddenItems": {
+      "obsidian-importer:Open Importer": false,
+      "obsidian-excalidraw-plugin:Create new drawing": false,
+      "bases:Create new base": false,
+      "switcher:Open quick switcher": false,
+      "graph:Open graph view": false,
+      "canvas:Create new canvas": false,
+      "daily-notes:Open today's daily note": false,
+      "templates:Insert template": false,
+      "command-palette:Open command palette": false
+    }
+  },
+  "active": "72491a156515851f",
+  "lastOpenFiles": [
+    "CRTP/0.1 Introduction to Active Directory.md",
+    "SQL Injection From Scratch.md",
+    "CRTP",
+    "Automation in bug bounty.md",
+    "Tryhackme/Linux priv esc.md",
+    "Tryhackme/Weaponization/Windows Scripting Host(WSH).md",
+    "Tryhackme/Weaponization/An HTML Application.md",
+    "Tryhackme/Weaponization/Command and Control/Command and Control.md",
+    "Untitled.md",
+    "SQL Injection Quick Notes.md",
+    "Web_security(Portswigger)/Access Control.md",
+    "Windows internals.md",
+    "Local AD lab/Attack vectors.md",
+    "Windows PRIV quicks notes while ctf.md",
+    "Tryhackme/Security Engineer/Security Engineer Intro.md",
+    "Windows log analysis.md",
+    "Tryhackme/Password Attack/Password Attack.md",
+    "Website to check.md",
+    "Things to learn.md",
+    "Tools.md",
+    "Random facts.md",
+    "Log analysis.md",
+    "Linux Log Analysis.md",
+    "Tryhackme/Resouces for bind-reverse shell.md",
+    "Tryhackme/DIGITAL FORENSICS AND INCIDENT RESPONSE.md",
+    "Tryhackme/CTF/Spring4Shell.md",
+    "Tryhackme/C2 command and control/C2 command and control.md",
+    "Bug_hunting",
+    "Crap/Pasted image 20241024173755.png",
+    "Crap/Pasted image 20241024165154.png",
+    "Crap/Pasted image 20241024164652.png",
+    "Crap/Pasted image 20241024163206.png",
+    "Web_security(Portswigger)",
+    "ECSS",
+    "Crap/Pasted image 20240714232339.png",
+    "Crap/Pasted image 20240702205420.png",
+    "Crap/Pasted image 20240624231736.png",
+    "Crap/Pasted image 20240624173257.png",
+    "Crap/Pasted image 20240830171453.png",
+    "Tryhackme/Security Engineer",
+    "Crap/Pasted image 20240828142717.png",
+    "Local AD lab",
+    "Crap",
+    "Tryhackme/CTF",
+    "Tryhackme/Active Directory/Breaching Active Direcctory",
+    "Tryhackme/Active Directory/Breaching Active Directory"
+  ]
+}

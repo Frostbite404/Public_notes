@@ -1,5 +1,5 @@
 {
-  "remoteURL": "https://github.com/Frostbite404/Notes.git",
+  "remoteURL": "git@github.com:Frostbite404/Notes.git",
   "gitLocation": "",
   "syncinterval": 0,
   "isSyncOnLoad": true,

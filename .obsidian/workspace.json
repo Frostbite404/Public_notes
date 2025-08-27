@@ -163,12 +163,14 @@
       "canvas:Create new canvas": false,
       "daily-notes:Open today's daily note": false,
       "templates:Insert template": false,
-      "command-palette:Open command palette": false
+      "command-palette:Open command palette": false,
+      "github-sync:Sync with Remote": false
     }
   },
-  "active": "72491a156515851f",
+  "active": "3e29f89c894998ba",
   "lastOpenFiles": [
     "CRTP/0.1 Introduction to Active Directory.md",
+    "Untitled 1.md",
     "SQL Injection From Scratch.md",
     "CRTP",
     "Automation in bug bounty.md",
@@ -194,7 +196,6 @@
     "Tryhackme/Resouces for bind-reverse shell.md",
     "Tryhackme/DIGITAL FORENSICS AND INCIDENT RESPONSE.md",
     "Tryhackme/CTF/Spring4Shell.md",
-    "Tryhackme/C2 command and control/C2 command and control.md",
     "Bug_hunting",
     "Crap/Pasted image 20241024173755.png",
     "Crap/Pasted image 20241024165154.png",

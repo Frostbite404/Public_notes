@@ -1,0 +1,12 @@
+{
+  "github-sync:github-sync-command": [
+    {
+      "modifiers": [
+        "Mod",
+        "Shift"
+      ],
+      "key": "S"
+    }
+  ],
+  "obsidian-excalidraw-plugin:save": []
+}

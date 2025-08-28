@@ -8,31 +8,31 @@
         "type": "tabs",
         "children": [
           {
-            "id": "3e29f89c894998ba",
+            "id": "f0c0c2e35095b917",
             "type": "leaf",
             "state": {
               "type": "markdown",
               "state": {
-                "file": "CRTP/0.1 Introduction to Active Directory.md",
+                "file": "Windows internals.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "0.1 Introduction to Active Directory"
+              "title": "Windows internals"
             }
           },
           {
-            "id": "822805c8382f73b3",
+            "id": "2ef9a667ac0ca64a",
             "type": "leaf",
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Test2 For github.md",
+                "file": "Windows internals.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Test2 For github"
+              "title": "Windows internals"
             }
           }
         ],
@@ -68,7 +68,7 @@
             "state": {
               "type": "search",
               "state": {
-                "query": "sql",
+                "query": "windows internal",
                 "matchingCase": false,
                 "explainSearch": false,
                 "collapseAll": false,
@@ -182,8 +182,18 @@
       "github-sync:Sync with Remote": false
     }
   },
-  "active": "822805c8382f73b3",
+  "active": "2ef9a667ac0ca64a",
   "lastOpenFiles": [
+    "Windows API.md",
+    "Windows internals.md",
+    "Website to check.md",
+    "Tools.md",
+    "Untitled 1.md",
+    "Tryhackme/Active Directory/Breaching Active Directory/LDAP.md",
+    "Tryhackme/Active Directory/Lateral Movement.md",
+    "Tryhackme/Active Directory/Breaching Active Directory.md",
+    "Tryhackme/Active Directory/Breaching Active Directory/Authentication Replay.md",
+    "Local AD lab/Attack vectors.md",
     "CRTP/0.1 Introduction to Active Directory.md",
     "Test2 For github.md",
     "SQL Injection From Scratch.md",
@@ -193,24 +203,14 @@
     "Tryhackme/Weaponization/Windows Scripting Host(WSH).md",
     "Tryhackme/Weaponization/An HTML Application.md",
     "Tryhackme/Weaponization/Command and Control/Command and Control.md",
-    "Untitled.md",
     "SQL Injection Quick Notes.md",
     "Web_security(Portswigger)/Access Control.md",
-    "Windows internals.md",
-    "Local AD lab/Attack vectors.md",
     "Windows PRIV quicks notes while ctf.md",
     "Tryhackme/Security Engineer/Security Engineer Intro.md",
     "Windows log analysis.md",
     "Tryhackme/Password Attack/Password Attack.md",
-    "Website to check.md",
     "Things to learn.md",
-    "Tools.md",
     "Random facts.md",
-    "Log analysis.md",
-    "Linux Log Analysis.md",
-    "Tryhackme/Resouces for bind-reverse shell.md",
-    "Tryhackme/DIGITAL FORENSICS AND INCIDENT RESPONSE.md",
-    "Tryhackme/CTF/Spring4Shell.md",
     "Bug_hunting",
     "Crap/Pasted image 20241024173755.png",
     "Crap/Pasted image 20241024165154.png",

@@ -1,6 +1,22 @@
 
 
 # Processes
+**processes** -
+			Task Manger
+			application
+			parent
+			child
+**components** - 
+			1. Private virtual address space 
+			2. EXE app
+			3. Open Handles
+			4. Security configs
+			5. PID process ID
+			6. Threads
+
+## 1.Private virtual address space 
+
+A private virtual address space is a secure memory illusion created by the operating system for each running program. It makes each program believe it has exclusive access to a vast, contiguous block of memory starting from zero, completely isolated from all other programs. This isolation prevents programs from interfering with or spying on each other, ensuring stability and security. The OS uses a "memory map" to silently translate the program's virtual addresses into real physical RAM locations, maintaining the illusion seamlessly.
 
 - A process maintains and represents the execution of a program; an application can contain one or more processes.
 
@@ -69,3 +85,4 @@ Proc memory injection involves enumerating the memory of a process via the /proc
 
 ### 8.Process Injection: Extra Window Memory Injection
 
+Adversaries may inject malicious code into process via Extra Window Memory (EWM) in order to evade process-based defenses as well as possibly elevate privileges. EWM injection is a method of executing arbitrary code in the address space of a separate live process.

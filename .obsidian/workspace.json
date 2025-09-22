@@ -13,26 +13,26 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Web_security(Portswigger)/PATH TRAVERSAL.md",
-                "mode": "source",
+                "file": "Web_Basics.md",
+                "mode": "preview",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "PATH TRAVERSAL"
+              "title": "Web_Basics"
             }
           },
           {
-            "id": "d3673c8db68f5f16",
+            "id": "a3ec117998bddda6",
             "type": "leaf",
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Tools.md",
+                "file": "Edusphere.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Tools"
+              "title": "Edusphere"
             }
           }
         ],
@@ -182,20 +182,25 @@
       "github-sync:Sync with Remote": false
     }
   },
-  "active": "d3673c8db68f5f16",
+  "active": "a3ec117998bddda6",
   "lastOpenFiles": [
-    "Tryhackme/Weaponization/Command and Control/Command and Control.md",
+    "Web_Basics.md",
+    "Edusphere.md",
+    "CSS",
+    "Crap/Pasted image 20250920183641.png",
+    "Web_security(Portswigger)/PATH TRAVERSAL.md",
+    "Tryhackme/Active Directory/Active Directory.md",
+    "Random facts.md",
+    "Phishing prevention.md",
     "Tools.md",
+    "Tryhackme/Weaponization/Command and Control/Command and Control.md",
     "Tryhackme/CTF/Spring4Shell.md",
     "Tryhackme/C2 command and control/C2 command and control.md",
     "Tryhackme/Active Directory/Lateral Movement.md",
     "CRTP/0.1 Introduction to Active Directory.md",
     "Tryhackme/Active Directory/Breaching Active Directory/LDAP.md",
-    "Web_Security_Basics.md",
     "CRTP/Pasted image 20250919162229.png",
     "Crap/Pasted image 20250919161240.png",
-    "Web_security(Portswigger)/PATH TRAVERSAL.md",
-    "Phishing prevention.md",
     "Windows PRIV quicks notes while ctf.md",
     "Web_security(Portswigger)/SQL Injection From Scratch.md",
     "Web_security(Portswigger)/SQL Injection Quick Notes.md",
@@ -212,9 +217,6 @@
     "Local AD lab/Attack vectors.md",
     "Test2 For github.md",
     "CRTP",
-    "Automation in bug bounty.md",
-    "Tryhackme/Linux priv esc.md",
-    "Tryhackme/Weaponization/Windows Scripting Host(WSH).md",
     "Bug_hunting",
     "Crap/Pasted image 20241024173755.png",
     "Crap/Pasted image 20241024165154.png",
@@ -223,12 +225,10 @@
     "Web_security(Portswigger)",
     "ECSS",
     "Crap/Pasted image 20240714232339.png",
-    "Crap/Pasted image 20240702205420.png",
     "Tryhackme/Security Engineer",
     "Local AD lab",
     "Crap",
     "Tryhackme/CTF",
-    "Tryhackme/Active Directory/Breaching Active Direcctory",
-    "Tryhackme/Active Directory/Breaching Active Directory"
+    "Tryhackme/Active Directory/Breaching Active Direcctory"
   ]
 }

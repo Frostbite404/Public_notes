@@ -105,9 +105,6 @@ Good Evening,
 Introduction- Ayush Jha (Trainee)
 Activity for the day:-
 1. Web application testing "assessments.edusphere.in". 
-   - Enumerating Janus WebRTC enpoint 
-   - Validating Session takeover and Session terminations by exposed Janus WebRTC Endpoint and Secret Key 
-   -  working on Report making  
 Project Manager:  Kiran Sir 
 Reporting Manager: Biswajeet Sir
 
@@ -438,7 +435,28 @@ Public IPs: 3.109.200.202, 65.1.154.29
 
 Local IP: 10.201.51.135
 
+---
 
+
+# Api Informations 
+
+- **Exam admin service -** 
+- **Exam Service-**
+- **WebRTC-** 
+- **Media Services-** 
+
+
+credentials
+
+| Username      | Password    |
+| ------------- | ----------- |
+| as_learner.51 | password123 |
+| as_learner.52 | password123 |
+| proctor.9     | password123 |
+| proctor.10    | password123 |
+| evaluator.9   | password123 |
+| evaluator.10  | password123 |
+| as_result1    | password123 |
 
 
 

@@ -4,109 +4,39 @@
     "type": "split",
     "children": [
       {
-        "id": "bf32d56d9b4eec2a",
+        "id": "fc28dd92d0587931",
         "type": "tabs",
         "children": [
           {
-            "id": "2edea145134d656c",
+            "id": "a5da23c34742e564",
             "type": "leaf",
             "state": {
               "type": "markdown",
               "state": {
-                "file": "NEUROREHABILITATION.md",
-                "mode": "preview",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "NEUROREHABILITATION"
-            }
-          },
-          {
-            "id": "e85eab632fdccbd1",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "Reez report.md",
+                "file": "Types of SQL injection.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Reez report"
+              "title": "Types of SQL injection"
             }
           },
           {
-            "id": "ac0edca8badc7db1",
+            "id": "610849c56db67ef8",
             "type": "leaf",
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Arpita/CLU4.md",
+                "file": "HTB/HyperText Transfer Protocol (HTTP).md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "CLU4"
-            }
-          },
-          {
-            "id": "775dc767c8feba04",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "Tryhackme/DIGITAL FORENSICS AND INCIDENT RESPONSE.md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "DIGITAL FORENSICS AND INCIDENT RESPONSE"
-            }
-          },
-          {
-            "id": "5a1e22aafcf5a345",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "Arpita/CLU4.md",
-                "mode": "preview",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "CLU4"
-            }
-          },
-          {
-            "id": "82795cd81604cb61",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "QUESTION 5.md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "QUESTION 5"
-            }
-          },
-          {
-            "id": "ff1056ab0a69e8c1",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "CLU5.md",
-                "mode": "preview",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "CLU5"
+              "title": "HyperText Transfer Protocol (HTTP)"
             }
           }
         ],
-        "currentTab": 5
+        "currentTab": 1
       }
     ],
     "direction": "vertical"
@@ -240,8 +170,6 @@
   },
   "left-ribbon": {
     "hiddenItems": {
-      "obsidian-importer:Open Importer": false,
-      "obsidian-excalidraw-plugin:Create new drawing": false,
       "bases:Create new base": false,
       "switcher:Open quick switcher": false,
       "graph:Open graph view": false,
@@ -249,56 +177,58 @@
       "daily-notes:Open today's daily note": false,
       "templates:Insert template": false,
       "command-palette:Open command palette": false,
+      "obsidian-importer:Open Importer": false,
+      "obsidian-excalidraw-plugin:Create new drawing": false,
       "github-sync:Sync with Remote": false
     }
   },
-  "active": "82795cd81604cb61",
+  "active": "610849c56db67ef8",
   "lastOpenFiles": [
-    "Arpita/CLU4.md",
-    "QUESTION 5.md",
-    "CLU5.md",
-    "Tryhackme/Linux priv esc.md",
-    "Pasted image 20251212121612.png",
-    "Pasted image 20251212121538.png",
-    "Tryhackme/DIGITAL FORENSICS AND INCIDENT RESPONSE.md",
-    "NEUROREHABILITATION.md",
-    "Tryhackme/Shell stabilization.md",
-    "Everyday update template.md",
-    "Reez report.md",
-    "Arpita/Rood’s Approach.md",
-    "Arpita",
-    "Checklist for AD.md",
-    "CRTP/0.1 Introduction to Active Directory.md",
-    "CRTP/Domain Enumeration.md",
+    "Command_injection.md",
+    "Types of SQL injection.md",
     "The Framework Of Leap.md",
+    "Arpita/CLU5.md",
+    "Crap/Pasted image 20260511145418.png",
+    "BEST/SQL _ WebGoat.md",
+    "BEST/XSS.md",
+    "DNS Zone Transfer.md",
+    "Crap/Pasted image 20260422233108.png",
+    "HTB/HyperText Transfer Protocol (HTTP).md",
+    "BEST/CSRF.md",
+    "HTB",
+    "Report.md",
+    "Windows PRIV quicks notes while ctf.md",
+    "BEST",
+    "HTTP Security Headers.md",
+    "Crap/Pasted image 20260315232249.png",
+    "Crap/Pasted image 20260315232137.png",
+    "Web_security(Portswigger)/SQL Injection Quick Notes.md",
+    "Web_security(Portswigger)/SQL Injection From Scratch.md",
+    "SSTI.md",
+    "Crap/Pasted image 20260312022312.png",
+    "Crap/Pasted image 20260312021702.png",
+    "Crap/Pasted image 20260312020316.png",
+    "Crap/Pasted image 20260312015621.png",
+    "Crap/Pasted image 20260312015124.png",
+    "Crap/Pasted image 20260312014532.png",
+    "Arpita/Unit2-Sports injuryII.md",
+    "rib_fracture.md",
+    "Arpita/Unit2-Ortho.md",
+    "Anterior Dislocation of the Shoulder.md",
+    "Coccyx Fracture.md",
+    "horacic Spine Fractures.md",
+    "Arpita/LUMBAR SPINE.md",
     "Untitled",
-    "Local AD lab/Attack vectors.md",
-    "Pasted image 20251016191747.png",
-    "Personal_methodology (1).md",
-    "title.md",
-    "Web_Basics.md",
-    "Things to learn.md",
-    "SSRF THM.md",
-    "Tryhackme/Weaponization/Command and Control/Command and Control.md",
-    "Tryhackme/Password Attack/Password Attack.md",
-    "Tryhackme/C2 command and control/C2 command and control.md",
-    "Edusphere.md",
-    "Checklist.md",
-    "Final_portswiggeer/Authentication.md",
+    "NetSqaure Challenges.md",
+    "Common Weakness Enumeration (CWE).md",
+    "QUESTION 5.md",
+    "Arpita/CLU4.md",
+    "Arpita",
     "Final_portswiggeer",
-    "Crap/Pasted image 20250924164757.png",
-    "Crap/Pasted image 20250924164746.png",
-    "Crap/Pasted image 20250924164643.png",
     "CSS",
-    "Crap/Pasted image 20250920183641.png",
-    "CRTP/Pasted image 20250919162229.png",
-    "Crap/Pasted image 20250919161240.png",
-    "Crap/Pasted image 20250901114104.png",
     "CRTP",
     "Bug_hunting",
     "Web_security(Portswigger)",
-    "ECSS",
-    "Tryhackme/Security Engineer",
-    "Local AD lab"
+    "ECSS"
   ]
 }

@@ -27,12 +27,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "HTB/HyperText Transfer Protocol (HTTP).md",
+                "file": "BEST/XSS.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "HyperText Transfer Protocol (HTTP)"
+              "title": "XSS"
             }
           }
         ],
@@ -184,17 +184,17 @@
   },
   "active": "610849c56db67ef8",
   "lastOpenFiles": [
+    "BEST/SQL _ WebGoat.md",
+    "BEST/CSRF.md",
+    "HTB/HyperText Transfer Protocol (HTTP).md",
     "Command_injection.md",
     "Types of SQL injection.md",
     "The Framework Of Leap.md",
     "Arpita/CLU5.md",
     "Crap/Pasted image 20260511145418.png",
-    "BEST/SQL _ WebGoat.md",
     "BEST/XSS.md",
     "DNS Zone Transfer.md",
     "Crap/Pasted image 20260422233108.png",
-    "HTB/HyperText Transfer Protocol (HTTP).md",
-    "BEST/CSRF.md",
     "HTB",
     "Report.md",
     "Windows PRIV quicks notes while ctf.md",
